@@ -1,3 +1,4 @@
+// Teste de edição local via VS Code
 // ═══════════════════════════════════════════════════════════════
 // CONFIG.js – Config-Driven Dispatch (Parte 1/3)
 // Adaptado à estrutura real das abas conforme "ESTRUTURA ABAS.md"
